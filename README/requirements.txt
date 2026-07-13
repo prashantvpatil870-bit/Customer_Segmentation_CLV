@@ -1,0 +1,73 @@
+# Customer Segmentation using RFM Analysis and K-Means Clustering
+
+## Project Overview
+This project analyzes customer purchasing behavior using the RFM (Recency, Frequency, Monetary) model and segments customers into different groups using the K-Means Clustering algorithm.
+
+The objective is to help businesses identify valuable customers and improve marketing strategies through data-driven insights.
+
+## Business Problem
+Businesses often have thousands of customers with different buying patterns. Instead of treating every customer the same, customer segmentation helps identify:
+- High-value customers
+- Regular customers
+- Low-value customers
+
+This enables targeted marketing and better customer retention.
+
+## Dataset
+- Dataset: Online Retail Dataset
+- Total Records: 541,909
+- Features: InvoiceNo, StockCode, Description, Quantity, InvoiceDate, UnitPrice, CustomerID, Country
+
+## Data Cleaning
+- Removed missing CustomerID values
+- Removed duplicate records
+- Converted InvoiceDate to datetime format
+- Created TotalAmount feature
+
+## Feature Engineering
+Created RFM features:
+- Recency
+- Frequency
+- Monetary
+
+## Machine Learning
+Algorithm Used:
+- K-Means Clustering
+
+Optimal Clusters:
+- 3 (Selected using the Elbow Method)
+
+## Tools & Technologies
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-learn
+- Jupyter Notebook
+- VS Code
+
+## Project Workflow
+1. Data Loading
+2. Data Cleaning
+3. Exploratory Data Analysis (EDA)
+4. Feature Engineering
+5. RFM Analysis
+6. Feature Scaling
+7. Elbow Method
+8. K-Means Clustering
+9. Cluster Visualization
+10. Business Insights
+
+## Results
+The customers were successfully segmented into three groups based on their purchasing behavior.
+
+These insights can be used for:
+- Personalized marketing
+- Customer retention
+- Loyalty programs
+- Business decision making
+
+## Author
+Prashant Patil
+Aspiring Data Analyst
